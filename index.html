@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title class="font-ice text-2xl">Blog PB</title>
+    <link href="./output.css" rel="stylesheet" />
+    <link rel="icon" href="./images/2.png" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body class="bg-slate-700">
+    <div>
+        <div class="flex items-center">
+            <img src="./images/2.png" class="w-[80px] h-[80px]" />
+            <h1 class="font-ice text-6xl text-cyan-500">Blog PB</h1>
+        </div>
+        <form
+            class="text-white font-super text-xl flex flex-col w-[400px] mx-auto gap-y-2 border p-5 border-white shadow-xl">
+            <h1 class="font-metal text-3xl text-white text-center">Add New Blog</h1>
+            <label class="flex justify-between gap-2">Title: <input type="text" id="tit-blog"
+                    class="focus:outline-none text-gray-500" />
+            </label>
+            <label class="flex justify-between gap-2">Author: <input type="text" id="au-blog"
+                    class="focus:outline-none text-gray-500" />
+            </label>
+            <label class="flex justify-between gap-2">Description: <input type="text" id="des-blog"
+                    class="focus:outline-none text-gray-500" />
+            </label>
+            <label class="flex justify-between gap-2"><input type="file" id="img-blog"
+                    class="focus:outline-none text-gray-500" />
+            </label>
+            <button class="bg-cyan-400 p-1 hover:bg-cyan-700" id="btn">Add Blog</button>
+        </form>
+        <div class="w-450 text-xl flex mx-auto justify-center mt-10">
+            <ul class="grid grid-cols-2 gap-8 " id="ulBlog">
+                <!-- <li class="flex justify-start w-[500px] gap-2 bg-black text-white p-5">
+                <img src="./images/nextjs.png" class="w-44 h-28" />
+                <div>
+                    <h1 class="text-2xl">NextJs là gì</h1>
+                    <p>By: Johnny Deep</p>
+                    <p class="">NextJs là ssssssssssss</p>
+                    <button class="bg-cyan-400 p-1 hover:bg-cyan-700">Read More</button>
+                    <i class="fa-solid fa-pen-to-square text-cyan-500"></i>
+                    <i class="fa-sharp fa-solid fa-trash text-red-600"></i>
+                </div>
+            </li>
+            <li class="flex justify-start w-[500px] gap-2 bg-black text-white p-5">
+                <img src="./images/nextjs.png" class="w-44 h-28" />
+                <div>
+                    <h1 class="text-2xl">NextJs là gì</h1>
+                    <p>By: Johnny Deep</p>
+                    <div>
+                    <p>NextJs là ssssssssssss</p>
+                    <button class="bg-cyan-400 p-1 hover:bg-cyan-700">Read More</button>
+                    <i class="fa-solid fa-pen-to-square text-cyan-500"></i>
+                    <i class="fa-sharp fa-solid fa-trash text-red-600"></i>
+                    </div>
+                </div>
+            </li> -->
+            </ul>
+        </div>
+    </div>
+    <script src="./index.js"></script>
+</body>
+</html>
